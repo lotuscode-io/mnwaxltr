@@ -1,0 +1,1 @@
+"""mnwaxltr CLI package."""
